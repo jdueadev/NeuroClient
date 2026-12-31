@@ -2231,7 +2231,10 @@ impl CortexClient {
     }
 
     /// Update a recording's metadata (title, description, tags).
-    #[deprecated(note = "Use `update_record_with` and `UpdateRecordRequest` instead.")]
+    #[deprecated(
+        since = "0.4.0",
+        note = "Use `update_record_with` and `UpdateRecordRequest` instead."
+    )]
     ///
     /// # Errors
     /// Returns any error produced by the underlying Cortex API call,
@@ -2445,7 +2448,10 @@ impl CortexClient {
     }
 
     /// Create a new subject.
-    #[deprecated(note = "Use `create_subject_with` and `SubjectRequest` instead.")]
+    #[deprecated(
+        since = "0.4.0",
+        note = "Use `create_subject_with` and `SubjectRequest` instead."
+    )]
     #[allow(clippy::too_many_arguments)]
     ///
     /// # Errors
@@ -2497,7 +2503,10 @@ impl CortexClient {
     }
 
     /// Update an existing subject's information.
-    #[deprecated(note = "Use `update_subject_with` and `SubjectRequest` instead.")]
+    #[deprecated(
+        since = "0.4.0",
+        note = "Use `update_subject_with` and `SubjectRequest` instead."
+    )]
     #[allow(clippy::too_many_arguments)]
     ///
     /// # Errors
@@ -2587,7 +2596,10 @@ impl CortexClient {
     /// Query subjects with filtering, sorting, and pagination.
     ///
     /// Returns a tuple of (subjects, `total_count`).
-    #[deprecated(note = "Use `query_subjects_with` and `QuerySubjectsRequest` instead.")]
+    #[deprecated(
+        since = "0.4.0",
+        note = "Use `query_subjects_with` and `QuerySubjectsRequest` instead."
+    )]
     ///
     /// # Errors
     /// Returns any error produced by the underlying Cortex API call,
@@ -2947,6 +2959,7 @@ impl CortexClient {
     /// Returns any error produced by the underlying Cortex API call,
     /// including connection, authentication, protocol, timeout, and configuration errors.
     #[deprecated(
+        since = "0.4.0",
         note = "Use `mental_command_training_threshold_with_request` and `MentalCommandTrainingThresholdRequest` instead."
     )]
     pub async fn mental_command_training_threshold_with_params(
@@ -3058,6 +3071,7 @@ impl CortexClient {
     /// Returns any error produced by the underlying Cortex API call,
     /// including connection, authentication, protocol, timeout, and configuration errors.
     #[deprecated(
+        since = "0.4.0",
         note = "Use `facial_expression_signature_type_with` and `FacialExpressionSignatureTypeRequest` instead."
     )]
     pub async fn facial_expression_signature_type(
@@ -3109,6 +3123,7 @@ impl CortexClient {
     /// Returns any error produced by the underlying Cortex API call,
     /// including connection, authentication, protocol, timeout, and configuration errors.
     #[deprecated(
+        since = "0.4.0",
         note = "Use `facial_expression_threshold_with` and `FacialExpressionThresholdRequest` instead."
     )]
     pub async fn facial_expression_threshold(
